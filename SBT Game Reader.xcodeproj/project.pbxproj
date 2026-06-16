@@ -1,0 +1,498 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9A0000012D10000100000001 /* SBTGameReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001012D10000100000001 /* SBTGameReaderApp.swift */; };
+		9A0000022D10000100000001 /* SBTReaderState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001022D10000100000001 /* SBTReaderState.swift */; };
+		9A0000032D10000100000001 /* SBTReaderModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001032D10000100000001 /* SBTReaderModels.swift */; };
+		9A0000042D10000100000001 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001042D10000100000001 /* DesignSystem.swift */; };
+		9A0000052D10000100000001 /* FieldDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001052D10000100000001 /* FieldDiagramView.swift */; };
+		9A0000062D10000100000001 /* SBTPlaybookAtlas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001062D10000100000001 /* SBTPlaybookAtlas.swift */; };
+		9A0000072D10000100000001 /* SBTReaderShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001072D10000100000001 /* SBTReaderShellView.swift */; };
+		9A0000082D10000100000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001082D10000100000001 /* OnboardingView.swift */; };
+		9A0000092D10000100000001 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001092D10000100000001 /* HomeView.swift */; };
+		9A0000102D10000100000001 /* MatchLabViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001102D10000100000001 /* MatchLabViews.swift */; };
+		9A0000112D10000100000001 /* SBTReadVaultViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001112D10000100000001 /* SBTReadVaultViews.swift */; };
+		9A0000122D10000100000001 /* SBTDrillViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001122D10000100000001 /* SBTDrillViews.swift */; };
+		9A0000132D10000100000001 /* ProfileAndMoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001132D10000100000001 /* ProfileAndMoreViews.swift */; };
+		9A0000142D10000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9A0001142D10000100000001 /* Assets.xcassets */; };
+		9A0000152D10000100000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0001152D10000100000001 /* AppDelegate.swift */; };
+		9A0000162D10000100000001 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9A0009012D10000100000001 /* FirebaseCore */; };
+		9A0000172D10000100000001 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 9A0009022D10000100000001 /* FirebaseAnalytics */; };
+		9A0000182D10000100000001 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 9A0009032D10000100000001 /* FirebaseMessaging */; };
+		9A0000192D10000100000001 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9A0001172D10000100000001 /* GoogleService-Info.plist */; };
+		9A0000202D10000100000001 /* SBTSignalBridgeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9A0009042D10000100000001 /* SBTSignalBridgeKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9A0000002D10000100000001 /* SBT Game Reader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SBT Game Reader.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A0001012D10000100000001 /* SBTGameReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTGameReaderApp.swift; sourceTree = "<group>"; };
+		9A0001022D10000100000001 /* SBTReaderState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTReaderState.swift; sourceTree = "<group>"; };
+		9A0001032D10000100000001 /* SBTReaderModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTReaderModels.swift; sourceTree = "<group>"; };
+		9A0001042D10000100000001 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		9A0001052D10000100000001 /* FieldDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FieldDiagramView.swift; sourceTree = "<group>"; };
+		9A0001062D10000100000001 /* SBTPlaybookAtlas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTPlaybookAtlas.swift; sourceTree = "<group>"; };
+		9A0001072D10000100000001 /* SBTReaderShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTReaderShellView.swift; sourceTree = "<group>"; };
+		9A0001082D10000100000001 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		9A0001092D10000100000001 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		9A0001102D10000100000001 /* MatchLabViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchLabViews.swift; sourceTree = "<group>"; };
+		9A0001112D10000100000001 /* SBTReadVaultViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTReadVaultViews.swift; sourceTree = "<group>"; };
+		9A0001122D10000100000001 /* SBTDrillViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SBTDrillViews.swift; sourceTree = "<group>"; };
+		9A0001132D10000100000001 /* ProfileAndMoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileAndMoreViews.swift; sourceTree = "<group>"; };
+		9A0001142D10000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9A0001152D10000100000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9A0001162D10000100000001 /* SBT Game Reader.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SBT Game Reader.entitlements"; sourceTree = "<group>"; };
+		9A0001172D10000100000001 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9A0002002D10000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A0000162D10000100000001 /* FirebaseCore in Frameworks */,
+				9A0000172D10000100000001 /* FirebaseAnalytics in Frameworks */,
+				9A0000182D10000100000001 /* FirebaseMessaging in Frameworks */,
+				9A0000202D10000100000001 /* SBTSignalBridgeKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9A0003002D10000100000001 = {
+			isa = PBXGroup;
+			children = (
+				9A0003012D10000100000001 /* SBT Game Reader */,
+				9A0003022D10000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A0003012D10000100000001 /* SBT Game Reader */ = {
+			isa = PBXGroup;
+			children = (
+				9A0003032D10000100000001 /* App */,
+				9A0003042D10000100000001 /* State */,
+				9A0003052D10000100000001 /* Models */,
+				9A0003062D10000100000001 /* Data */,
+				9A0003072D10000100000001 /* Components */,
+				9A0003082D10000100000001 /* Views */,
+				9A0001142D10000100000001 /* Assets.xcassets */,
+				9A0001162D10000100000001 /* SBT Game Reader.entitlements */,
+			);
+			path = "SBT Game Reader";
+			sourceTree = "<group>";
+		};
+		9A0003022D10000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A0000002D10000100000001 /* SBT Game Reader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A0003032D10000100000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001012D10000100000001 /* SBTGameReaderApp.swift */,
+				9A0001152D10000100000001 /* AppDelegate.swift */,
+				9A0001172D10000100000001 /* GoogleService-Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9A0003042D10000100000001 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001022D10000100000001 /* SBTReaderState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		9A0003052D10000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001032D10000100000001 /* SBTReaderModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9A0003062D10000100000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001062D10000100000001 /* SBTPlaybookAtlas.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		9A0003072D10000100000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001042D10000100000001 /* DesignSystem.swift */,
+				9A0001052D10000100000001 /* FieldDiagramView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9A0003082D10000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9A0001072D10000100000001 /* SBTReaderShellView.swift */,
+				9A0001082D10000100000001 /* OnboardingView.swift */,
+				9A0001092D10000100000001 /* HomeView.swift */,
+				9A0001102D10000100000001 /* MatchLabViews.swift */,
+				9A0001112D10000100000001 /* SBTReadVaultViews.swift */,
+				9A0001122D10000100000001 /* SBTDrillViews.swift */,
+				9A0001132D10000100000001 /* ProfileAndMoreViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9A0004002D10000100000001 /* SBT Game Reader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A0007002D10000100000001 /* Build configuration list for PBXNativeTarget "SBT Game Reader" */;
+			buildPhases = (
+				9A0005002D10000100000001 /* Sources */,
+				9A0002002D10000100000001 /* Frameworks */,
+				9A0005012D10000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SBT Game Reader";
+			packageProductDependencies = (
+				9A0009012D10000100000001 /* FirebaseCore */,
+				9A0009022D10000100000001 /* FirebaseAnalytics */,
+				9A0009032D10000100000001 /* FirebaseMessaging */,
+				9A0009042D10000100000001 /* SBTSignalBridgeKit */,
+			);
+			productName = "SBT Game Reader";
+			productReference = 9A0000002D10000100000001 /* SBT Game Reader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A0006002D10000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					9A0004002D10000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 9A0006012D10000100000001 /* Build configuration list for PBXProject "SBT Game Reader" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9A0003002D10000100000001;
+			packageReferences = (
+				9A0009002D10000100000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				9A0009052D10000100000001 /* XCLocalSwiftPackageReference "SBTSignalBridgeKit" */,
+			);
+			productRefGroup = 9A0003022D10000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9A0004002D10000100000001 /* SBT Game Reader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9A0005012D10000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A0000142D10000100000001 /* Assets.xcassets in Resources */,
+				9A0000192D10000100000001 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9A0005002D10000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A0000012D10000100000001 /* SBTGameReaderApp.swift in Sources */,
+				9A0000152D10000100000001 /* AppDelegate.swift in Sources */,
+				9A0000022D10000100000001 /* SBTReaderState.swift in Sources */,
+				9A0000032D10000100000001 /* SBTReaderModels.swift in Sources */,
+				9A0000042D10000100000001 /* DesignSystem.swift in Sources */,
+				9A0000052D10000100000001 /* FieldDiagramView.swift in Sources */,
+				9A0000062D10000100000001 /* SBTPlaybookAtlas.swift in Sources */,
+				9A0000072D10000100000001 /* SBTReaderShellView.swift in Sources */,
+				9A0000082D10000100000001 /* OnboardingView.swift in Sources */,
+				9A0000092D10000100000001 /* HomeView.swift in Sources */,
+				9A0000102D10000100000001 /* MatchLabViews.swift in Sources */,
+				9A0000112D10000100000001 /* SBTReadVaultViews.swift in Sources */,
+				9A0000122D10000100000001 /* SBTDrillViews.swift in Sources */,
+				9A0000132D10000100000001 /* ProfileAndMoreViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9A0006022D10000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9A0006032D10000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9A0007012D10000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "SBT Game Reader/SBT Game Reader.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SBT Game Reader";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSCameraUsageDescription = "SBT Game Reader uses the camera only when a trusted web experience asks you to upload media.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SBT Game Reader uses the microphone only when a trusted web experience requests media capture.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "SBT Game Reader uses the photo library only when you choose media to upload.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "remote-notification";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sbt.gamereader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		9A0007022D10000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "SBT Game Reader/SBT Game Reader.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SBT Game Reader";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSCameraUsageDescription = "SBT Game Reader uses the camera only when a trusted web experience asks you to upload media.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SBT Game Reader uses the microphone only when a trusted web experience requests media capture.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "SBT Game Reader uses the photo library only when you choose media to upload.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "remote-notification";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sbt.gamereader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9A0006012D10000100000001 /* Build configuration list for PBXProject "SBT Game Reader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A0006022D10000100000001 /* Debug */,
+				9A0006032D10000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9A0007002D10000100000001 /* Build configuration list for PBXNativeTarget "SBT Game Reader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A0007012D10000100000001 /* Debug */,
+				9A0007022D10000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		9A0009052D10000100000001 /* XCLocalSwiftPackageReference "SBTSignalBridgeKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SBTSignalBridgeKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9A0009002D10000100000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9A0009012D10000100000001 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A0009002D10000100000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		9A0009022D10000100000001 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A0009002D10000100000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		9A0009032D10000100000001 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A0009002D10000100000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		9A0009042D10000100000001 /* SBTSignalBridgeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A0009052D10000100000001 /* XCLocalSwiftPackageReference "SBTSignalBridgeKit" */;
+			productName = SBTSignalBridgeKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9A0006002D10000100000001 /* Project object */;
+}
